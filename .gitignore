@@ -1,0 +1,19 @@
+# models (too large for git)
+Models/*.pt
+Models/*.h5
+Models/*.weights.h5
+
+# dataset (too large)
+combined2/
+Dataset/
+
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+Thumbs.db
